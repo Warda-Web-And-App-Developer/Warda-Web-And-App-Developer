@@ -88,7 +88,7 @@ const warda = {
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/warda-web-developer-1w68p195/)
 [![Email](https://img.shields.io/badge/Email-d2133b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:webandappdeveloperwarda17@gmail.com)
 [![Pinterest](https://img.shields.io/badge/Pinterest-e60023?style=for-the-badge&logo=pinterest&logoColor=white)](https://www.pinterest.com/warda_developer/_profile/)
-[![YouTube](https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCjiuI7Kaoca3AtGWMKo10EQ)
+[![YouTube](https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@W.DevAcademy)
 [![Facebook](https://img.shields.io/badge/Facebook-1877f2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61596152099258)
 [![Alumni](https://img.shields.io/badge/Alumni-0d1330?style=for-the-badge&logo=googlescholar&logoColor=ff3b5c)](https://alumni.saylanimit.com/wardadeveloper)
 
